@@ -47,9 +47,9 @@
                     "priority": 0
                 },
                 {
-                    "name": "Crouch",
+                    "name": "History",
                     "type": "Button",
-                    "id": "21bef70a-7e4b-42e3-ae7d-431f5d425042",
+                    "id": "ca7b0daf-ec50-4db1-a10d-5cc69d8262fd",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -117,7 +117,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Roll",
+                    "name": "UIInteract",
                     "type": "Button",
                     "id": "3d6ebbd6-4601-4e21-8c18-888c6aceff1d",
                     "expectedControlType": "",
@@ -135,16 +135,6 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
-                },
-                {
-                    "name": "Car",
-                    "type": "Button",
-                    "id": "3294943a-9b04-48a5-b4f7-bf42c149b5f9",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
                 }
             ],
             "bindings": [
@@ -154,7 +144,7 @@
                     "path": "<Gamepad>/leftStick",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Gamepad;Gameplay",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -286,7 +276,7 @@
                     "path": "<Gamepad>/rightStick",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Gamepad;Gameplay",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Look",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -297,7 +287,7 @@
                     "path": "<Pointer>/delta",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse;Touch",
+                    "groups": ";Keyboard&Mouse;Touch;Keybroad",
                     "action": "Look",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -319,7 +309,7 @@
                     "path": "<Gamepad>/buttonWest",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Gamepad;Gameplay",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Attack",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -418,7 +408,7 @@
                     "path": "<Gamepad>/leftStickPress",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Gamepad",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Sprint",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -451,7 +441,7 @@
                     "path": "<Gamepad>/rightStickPress",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Gamepad",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Dash",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -484,7 +474,7 @@
                     "path": "<Gamepad>/start",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Gamepad",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Pause",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -507,7 +497,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse;Keybroad",
-                    "action": "Roll",
+                    "action": "UIInteract",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -517,8 +507,8 @@
                     "path": "<Gamepad>/leftTrigger",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Gamepad",
-                    "action": "Roll",
+                    "groups": "Gamepad;Gamepad",
+                    "action": "UIInteract",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -529,7 +519,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "XR",
-                    "action": "Roll",
+                    "action": "UIInteract",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -550,7 +540,7 @@
                     "path": "<Gamepad>/leftShoulder",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Gamepad",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Map",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -563,39 +553,6 @@
                     "processors": "",
                     "groups": "XR",
                     "action": "Map",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "b4b42898-ea3d-442e-9e9c-bee8ba4d30fa",
-                    "path": "<Keyboard>/f",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Keyboard&Mouse;Keybroad",
-                    "action": "Car",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "35f778f3-d529-4d02-9788-b25716f28371",
-                    "path": "<Gamepad>/dpad/left",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Gamepad",
-                    "action": "Car",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "56c695c7-7c3d-480b-9d2c-fba792fb4f84",
-                    "path": "<XRController>/trigger",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "XR",
-                    "action": "Car",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -616,7 +573,7 @@
                     "path": "<Gamepad>/buttonSouth",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Gamepad",
+                    "groups": "Gamepad;Gamepad",
                     "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -678,23 +635,23 @@
                 },
                 {
                     "name": "",
-                    "id": "0173e702-8160-43fe-924b-551bcf37d59b",
-                    "path": "<Gamepad>/buttonEast",
+                    "id": "ae8b30d2-4605-4c49-99df-b4aa46fd9cc4",
+                    "path": "<Keyboard>/x",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Gamepad;Keybroad",
-                    "action": "Crouch",
+                    "groups": "Keyboard&Mouse;Keybroad",
+                    "action": "History",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "7456e232-a108-4040-9f56-4038dc3d4c2b",
-                    "path": "<Keyboard>/c",
+                    "id": "ed1d6142-cb99-4777-8374-f64510202367",
+                    "path": "<Gamepad>/dpad/up",
                     "interactions": "",
                     "processors": "",
-                    "groups": "Keyboard&Mouse",
-                    "action": "Crouch",
+                    "groups": "Gamepad;Gamepad",
+                    "action": "History",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
@@ -1245,8 +1202,8 @@
             ]
         },
         {
-            "name": "Gameplay",
-            "bindingGroup": "Gameplay",
+            "name": "Gamepad",
+            "bindingGroup": "Gamepad",
             "devices": [
                 {
                     "devicePath": "<Gamepad>",
