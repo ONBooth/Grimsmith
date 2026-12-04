@@ -15,6 +15,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private InputActionReference _mapAction;
     
     [SerializeField] private PauseMenu _pauseMenu;
+    [SerializeField] private PanelManager _panelManager;
 
     private void Awake()
     {
@@ -85,7 +86,7 @@ public class PlayerController : MonoBehaviour
         // Call PauseMenu _pauseMenu.Toggle();
     }
 
-    // ---------------------- Panels 
+    // ---------------------- Panels (PanelManager logic)
 
     private void OnHistoryPerformed(InputAction.CallbackContext ctx)
     {

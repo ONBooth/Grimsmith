@@ -5,30 +5,33 @@ using UnityEngine;
 /// <summary>
 /// Everything that is saved gets written here 
 /// </summary>
+[Serializable]
 public class SaveData : MonoBehaviour
 {
-    public string StoryProgress;
-    public String inkPath;
+    
+    public string storyState;        // full ink state: variables, current position, visit counts
+    public string inkPath;           // readable "where in the ink tree", e.g. "kitchen.0"
     public string currentRoom;
-    public Vector3 PlayerPosition;
-    public Quaternion PlayerRotation = Quaternion.identity;
-    public List<GameObject> Rooms;
+    public Vector3 playerPosition;
+    public Quaternion playerRotation = Quaternion.identity;
     public List<string> history = new();
     public List<string> visitedRooms = new();
-    public string saveLast;
+    public string savedAt;
 }
 
-/// <summary> everything gets written to a notebok.json.
-///
+/// <summary>Everything that gets written to notebook.json.</summary>
 [Serializable]
-public class NotebookData
+public class InkNotebookData
 {
-    public List<NotebookEntry> entries = new();
+    public List<InkNotebookEntry> entries = new();
 }
 
 [Serializable]
-public class NotebookEntry
+public class InkNotebookEntry
 {
     public string name;
     public string json;
 }
+
+
+
