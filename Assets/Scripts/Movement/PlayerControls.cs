@@ -566,6 +566,17 @@ public partial class @PlayerControls: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
+                    ""id"": ""504a4cd5-eff1-45a2-b9af-fb4d15818daf"",
+                    ""path"": ""<Keyboard>/escape"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": ""Keyboard&Mouse;Keybroad"",
+                    ""action"": ""Pause"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
                     ""id"": ""3ce5c52a-247f-40c9-8207-74a045813309"",
                     ""path"": ""<Gamepad>/start"",
                     ""interactions"": """",
